@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-au">
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
@@ -27,7 +27,7 @@
     <!-- Brand -->
     <h1 class="sr-hidden">ACME Fashion House</h1>
     <a class="navbar-brand" href="#">
-      <img src="./assets/img/site/logo.png" width="209" height="81">
+      <img src="./assets/img/site/logo.png" width="209" height="81" alt="ACME Logo">
     </a>
 
     <!-- Collapse -->
@@ -121,7 +121,7 @@
 
           <div class="border">
 
-            <label>Title</label>
+            <label for="title">Title</label>
             <div class="form-group">
               <select class="custom-select" id="title">
                 <option value="? string: ?"></option>
@@ -138,17 +138,17 @@
               </select>
             </div>
 
-            <label>First Name</label>
+            <label for="first">First Name</label>
             <div class="form-group">
               <input type="text" id="first" class="form-control" autocomplete="off">
             </div>
 
-            <label>Last Name</label>
+            <label for="last">Last Name</label>
             <div class="form-group">
               <input type="text" id="last" class="form-control" autocomplete="off" maxlength="40">
             </div>
 
-            <label>Email Address</label>
+            <label for="email">Email Address</label>
             <div class="form-group">
               <input type="text" id="email" class="form-control" autocomplete="off">
             </div>
@@ -201,7 +201,7 @@
           <form class="mb-11">
             <div class="form-row align-items-start">
               <div class="col">
-                <input type="email" class="form-control form-control-gray-700 form-control-lg" placeholder="Enter Email *">
+                <input type="email" id="newsletter-email" class="form-control form-control-gray-700 form-control-lg" placeholder="Enter Email *" aria-label="Enter your email for the newsletter">
               </div>
               <div class="col-auto">
                 <button type="submit" class="btn btn-gray-500 btn-lg">Subscribe</button>
@@ -213,14 +213,12 @@
       <div class="row">
         <div class="col-12 col-md-3">
           <!-- Heading -->
-          <img src="./assets/img/site/logobw.png" width="205" height="81">
+          <img src="./assets/img/site/logobw.png" width="205" height="81" alt="ACME Logo">
         </div>
         <div class="col-6 col-sm">
 
           <!-- Heading -->
-          <div class="heading-xxs mb-4 text-white">
-            <h2>Support</h2>
-          </div>
+          <h2 class="heading-xxs mb-4 text-white">Support</h2>
           <ul>
             <li><a class="text-gray-300 " href="#">Contact Us</a></li>
             <li><a class="text-gray-300 " href="#">FAQs</a></li>
@@ -231,9 +229,7 @@
         <div class="col-6 col-sm">
 
           <!-- Heading -->
-          <div class="heading-xxs mb-4 text-white">
-            <h2>Shop</h2>
-          </div>
+          <h2 class="heading-xxs mb-4 text-white">Shop</h2>
           <ul>
             <li><a class="text-gray-300 " href="#">Men's Shopping</a></li>
             <li><a class="text-gray-300 " href="#">Women's Shopping</a></li>
@@ -244,9 +240,7 @@
         <div class="col-6 col-sm">
 
           <!-- Heading -->
-          <div class="heading-xxs mb-4 text-white">
-            <h2>Company</h2>
-          </div>
+          <h2 class="heading-xxs mb-4 text-white">Company</h2>
           <ul>
             <li><a class="text-gray-300 " href="#">How we work</a></li>
             <li><a class="text-gray-300 " href="#">Achievements</a></li>
@@ -258,9 +252,7 @@
         <div class="col-6 col-sm">
 
           <!-- Heading -->
-          <div class="heading-xxs mb-4 text-white">
-            <h2>Contact</h2>
-          </div>
+          <h2 class="heading-xxs mb-4 text-white">Contact</h2>
           <ul>
             <li><a class="text-gray-300 " href="#">Contact Us</a></li>
             <li><a class="text-gray-300 " href="#">Become a Dealer</a></li>
@@ -276,12 +268,12 @@
           <div class="col-auto">
 
             <!-- Payment methods -->
-            <img class="footer-payment" src="./assets/img/payment/mastercard.svg" >
-            <img class="footer-payment" src="./assets/img/payment/visa.svg" >
-            <img class="footer-payment" src="./assets/img/payment/amex.svg" >
-            <img class="footer-payment" src="./assets/img/payment/paypal.svg" >
-            <img class="footer-payment" src="./assets/img/payment/maestro.svg" >
-            <img class="footer-payment" src="./assets/img/payment/klarna.svg" >
+            <img class="footer-payment" src="./assets/img/payment/mastercard.svg" alt="Mastercard">
+            <img class="footer-payment" src="./assets/img/payment/visa.svg" alt="Visa">
+            <img class="footer-payment" src="./assets/img/payment/amex.svg" alt="American Express">
+            <img class="footer-payment" src="./assets/img/payment/paypal.svg" alt="PayPal">
+            <img class="footer-payment" src="./assets/img/payment/maestro.svg" alt="Maestro">
+            <img class="footer-payment" src="./assets/img/payment/klarna.svg" alt="Klarna">
 
           </div>
         </div>
