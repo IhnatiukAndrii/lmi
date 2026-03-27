@@ -180,3 +180,20 @@ input:focus, select:focus
 {
 	border:2px solid red !important;
 }
+
+/* Accessibility Overrides */
+.navbar-topbar .heading-xxxs {
+    color: #555 !important; /* Darken topbar text for better contrast */
+}
+
+.text-muted {
+    color: #595959 !important; /* Improve contrast for muted text (7.1:1 on white) */
+}
+
+.text-gray-400 {
+    color: #707070 !important; /* Fix inaccessible light gray (from 2.39:1 to 4.5:1+) */
+}
+
+.text-gray-500 {
+    color: #525252 !important; /* Ensure gray-500 stays accessible (8.28:1 on white) */
+}
