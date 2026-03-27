@@ -118,12 +118,13 @@
           <p class="text-gray-500">
             Become an ACME privilege member and get access to exclusive early season fashion
           </p>
+          <p class="text-gray-500 font-size-xs mb-4">* Required fields</p>
 
           <div class="border">
 
-            <label for="title">Title</label>
+            <label for="title">Title *</label>
             <div class="form-group">
-              <select class="custom-select" id="title">
+              <select class="custom-select" id="title" required aria-required="true">
                 <option value="? string: ?"></option>
                 <option value="Mr">Mr</option>
                 <option value="Mrs">Mrs</option>
@@ -138,19 +139,19 @@
               </select>
             </div>
 
-            <label for="first">First Name</label>
+            <label for="first">First Name *</label>
             <div class="form-group">
-              <input type="text" id="first" class="form-control" autocomplete="off">
+              <input type="text" id="first" class="form-control" autocomplete="off" required aria-required="true">
             </div>
 
-            <label for="last">Last Name</label>
+            <label for="last">Last Name *</label>
             <div class="form-group">
-              <input type="text" id="last" class="form-control" autocomplete="off" maxlength="40">
+              <input type="text" id="last" class="form-control" autocomplete="off" maxlength="40" required aria-required="true">
             </div>
 
-            <label for="email">Email Address</label>
+            <label for="email">Email Address *</label>
             <div class="form-group">
-              <input type="text" id="email" class="form-control" autocomplete="off">
+              <input type="text" id="email" class="form-control" autocomplete="off" required aria-required="true">
             </div>
 
             <div class="custom-control custom-checkbox form-group">
